@@ -50,7 +50,7 @@ title: "Abuelita"
 
 **Número de páginas:** 30.
 
-**ISBN:** 9789560849632.
+**ISBN:** 9789560849632
 
 ## Dónde conseguirlo
 

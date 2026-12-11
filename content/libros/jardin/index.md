@@ -55,7 +55,7 @@ Una entrañable historia sobre la empatía, la solidaridad y el poder de compart
 
 **Número de páginas:** 44.
 
-**ISBN:** 9789560849601.
+**ISBN:** 9789560849601
 
 ## Dónde conseguirlo
 

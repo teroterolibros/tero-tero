@@ -53,7 +53,7 @@ showReadingTime: false
 
 **Número de páginas:** 32.
 
-**ISBN:** 9789560849625.
+**ISBN:** 9789560849625
 
 ## Dónde conseguirlo
 

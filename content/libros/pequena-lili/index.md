@@ -53,7 +53,7 @@ Una tierna y poderosa reflexión sobre el tiempo de calidad, la importancia de e
 
 **Número de páginas:** 32.
 
-**ISBN:** 9789560849618.
+**ISBN:** 9789560849618
 
 ## Dónde conseguirlo
 
