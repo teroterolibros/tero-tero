@@ -1,0 +1,383 @@
+
+
+/* GALERÍA INTERACTIVA DE LIBROS */
+
+.book-carousel {
+  position: relative;
+  width: 100%;
+  max-width: 850px;
+  margin: 0 auto 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.book-carousel-viewport {
+  width: 100%;
+  overflow: hidden;
+}
+
+.book-carousel-track {
+  display: flex;
+  transition: transform 0.55s ease-in-out;
+  will-change: transform;
+}
+
+.book-carousel-track img {
+  flex: 0 0 100%;
+  width: 100%;
+  height: 480px;
+  object-fit: contain;
+  display: block;
+}
+
+.carousel-arrow {
+  flex-shrink: 0;
+  border: none;
+  background: transparent;
+  color: inherit;
+  font-size: 2.5rem;
+  cursor: pointer;
+  padding: 5px;
+  transition: opacity 0.2s ease;
+}
+
+.carousel-arrow:hover {
+  opacity: 0.55;
+}
+
+/* MENOS ESPACIO ENTRE LOS TEXTOS */
+
+.prose h2 {
+  margin-top: 1.3rem;
+  margin-bottom: 0.4rem;
+}
+
+.prose p {
+  margin-top: 0.35rem;
+  margin-bottom: 0.8rem;
+  line-height: 1.65;
+}
+
+@media (max-width: 640px) {
+  .book-carousel-track img {
+    height: 350px;
+  }
+
+  .carousel-arrow {
+    font-size: 2rem;
+  }
+}
+
+/* FICHA DE LIBRO: ESPACIOS MÁS COMPACTOS */
+
+.article-header {
+  margin-bottom: 0.5rem !important;
+}
+
+.article-title {
+  margin-bottom: 0.3rem !important;
+}
+
+.article-content {
+  margin-top: 0 !important;
+}
+
+.book-carousel {
+  margin-top: 0 !important;
+  margin-bottom: 0.5rem !important;
+}
+
+.prose h2 {
+  margin-top: 0.8rem !important;
+  margin-bottom: 0.25rem !important;
+}
+
+/* AJUSTE FINO: TÍTULO Y GALERÍA */
+
+article header {
+  margin-bottom: 0.2rem !important;
+  padding-bottom: 0 !important;
+}
+
+article header h1 {
+  margin-bottom: 0 !important;
+  padding-bottom: 0 !important;
+}
+
+article .book-carousel {
+  margin-top: 0 !important;
+  margin-bottom: 0.4rem !important;
+}
+
+/* CATÁLOGO DE LIBROS TERO TERO */
+
+.books-catalog {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 2.5rem;
+  max-width: 1100px;
+  margin: 1.5rem auto 3rem;
+}
+
+.book-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.25rem;
+}
+
+.book-item img {
+  width: 100%;
+  height: 450px;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.book-item img:hover {
+  transform: translateY(-5px);
+}
+
+.book-item a {
+  color: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration: none;
+  line-height: 1.4;
+}
+
+.book-item a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* TABLET Y CELULAR */
+
+@media (max-width: 768px) {
+  .books-catalog {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2rem 1.2rem;
+  }
+
+  .book-item img {
+    height: 300px;
+  }
+}
+
+/* AJUSTE DE TAMAÑO DEL CATÁLOGO */
+
+.books-catalog {
+  width: calc(100% + 8rem) !important;
+  max-width: 1300px !important;
+  margin-left: -4rem !important;
+  gap: 1.5rem !important;
+}
+
+.book-item {
+  gap: 0.1rem !important;
+}
+
+.book-item img {
+  height: 500px !important;
+  width: 100% !important;
+}
+
+.book-item a {
+  margin-top: 0 !important;
+  line-height: 1.25 !important;
+}
+
+@media (max-width: 768px) {
+  .books-catalog {
+    width: 100% !important;
+    margin: 1.5rem auto 3rem !important;
+    gap: 1.5rem 1rem !important;
+  }
+
+  .book-item img {
+    height: 300px !important;
+  }
+}
+
+/* ELIMINAR ESPACIO ENTRE PORTADA Y TÍTULO */
+
+.book-item {
+  gap: 0 !important;
+  justify-content: flex-start !important;
+}
+
+.book-item img {
+  height: auto !important;
+  max-height: none !important;
+  width: 100% !important;
+  object-fit: contain;
+  display: block;
+  margin: 0 !important;
+}
+
+.book-item a {
+  display: block;
+  margin: 0 !important;
+  padding: 0 !important;
+  line-height: 1.3 !important;
+}
+
+.book-item {
+  gap: 0.35rem !important;
+}
+
+.book-item a {
+  padding-top: 0.15rem !important;
+  line-height: 1.4 !important;
+}
+
+/* ALINEACIÓN DEL TÍTULO DEL CATÁLOGO */
+
+article header {
+  text-align: left !important;
+}
+
+article header h1 {
+  text-align: left !important;
+}
+
+.books-catalog {
+  width: 100% !important;
+  max-width: 1300px !important;
+  margin: 1.5rem auto 3rem !important;
+}
+
+/* PORTADAS MÁS GRANDES Y CATÁLOGO ALINEADO */
+
+.books-catalog {
+  max-width: 1400px !important;
+  width: calc(100% + 6rem) !important;
+  margin-left: -3rem !important;
+  gap: 1.5rem !important;
+}
+
+.book-item img {
+  width: 100% !important;
+  height: auto !important;
+  max-height: none !important;
+  object-fit: contain !important;
+}
+
+.book-item {
+  gap: 0.35rem !important;
+}
+
+@media (max-width: 768px) {
+  .books-catalog {
+    width: 100% !important;
+    margin: 1.5rem auto 3rem !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* ALINEAR TÍTULO Y CATÁLOGO */
+
+article header {
+  width: calc(100% + 6rem) !important;
+  margin-left: -3rem !important;
+  text-align: left !important;
+}
+
+article header h1 {
+  text-align: left !important;
+  width: 100% !important;
+}
+
+.books-catalog {
+  width: calc(100% + 6rem) !important;
+  max-width: 1400px !important;
+  margin-left: -3rem !important;
+}
+
+@media (max-width: 768px) {
+  article header,
+  .books-catalog {
+    width: 100% !important;
+    margin-left: 0 !important;
+  }
+}
+
+/* VOLVER AL CATÁLOGO */
+
+.back-to-books {
+  margin-top: 2rem;
+  text-align: left;
+}
+
+.back-to-books a {
+  color: inherit;
+  font-size: 0.8rem;
+  text-decoration: none;
+  opacity: 0.65;
+  transition: opacity 0.2s ease;
+}
+
+.back-to-books a:hover {
+  opacity: 1;
+}
+
+/* COLOR CELESTE AL PASAR EL MOUSE */
+
+a:hover,
+a:focus-visible {
+  color: #78C7E8 !important;
+}/* COLOR CELESTE DEL SUBRAYADO DE LOS ENLACES */
+a:hover,
+a:focus-visible {
+  text-decoration-color: #78C7E8 !important;
+}
+/* Subrayado celeste en el menú principal */
+header nav a:hover,
+header nav a:hover span {
+  text-decoration-color: #78C7E8 !important;
+  text-decoration-line: underline !important;
+}
+
+/* Eliminar el morado de los elementos decorativos */
+header nav a:hover [class*="decoration-primary"] {
+  text-decoration-color: #78C7E8 !important;
+}
+/* COLOR CELESTE PARA TODOS LOS EFECTOS DE ENLACES */
+
+a,
+a:link,
+a:visited,
+a:hover,
+a:focus,
+a:focus-visible,
+a:active,
+a *,
+a:hover *,
+a:focus * {
+  text-decoration-color: #78C7E8 !important;
+  -webkit-text-decoration-color: #78C7E8 !important;
+}
+
+/* Evitar decoraciones moradas en enlaces con imágenes */
+a img,
+a:hover img,
+a:focus img {
+  outline-color: #78C7E8 !important;
+  border-color: #78C7E8 !important;
+}
+
+/* PALETA CELESTE TERO TERO - REEMPLAZA EL MORADO DE CONGO */
+
+:root {
+  --color-primary-50: 240, 249, 253;
+  --color-primary-100: 220, 241, 250;
+  --color-primary-200: 190, 226, 242;
+  --color-primary-300: 153, 211, 235;
+  --color-primary-400: 120, 199, 232;
+  --color-primary-500: 120, 199, 232;
+  --color-primary-600: 69, 169, 214;
+  --color-primary-700: 48, 143, 190;
+  --color-primary-800: 35, 113, 154;
+  --color-primary-900: 25, 83, 116;
+}

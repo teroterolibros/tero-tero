@@ -3,14 +3,15 @@ label = "English"
 direction = "ltr"
 weight = 1
 
-title = "Inicio"
+title = "Tero Tero"
 # copyright = "Copy, _right?_ :thinking_face:"
 
 [params]
   dateFormat = "2 January 2006"
 
   # mainSections = ["section1", "section2"]
-  # description = "My awesome website"
+
+description = "Sello editorial infantil chileno"
 
 [params.author]
   # name = "Your name here"

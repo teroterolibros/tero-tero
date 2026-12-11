@@ -1,6 +1,8 @@
 baseURL = "https://teroterolibros.cl/"
-languageCode = "en"
-defaultContentLanguage = "en"
+languageCode = "es"
+defaultContentLanguage = "es"
+
+title = "Tero Tero"
 
 theme = "congo"
 
