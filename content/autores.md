@@ -103,3 +103,18 @@ showReadingTime: false
 <div style="text-align: center; margin: 5rem 0 2rem;">
   <img src="/logo-naranja.png" alt="TERO TERO" style="width: 110px; height: auto;">
 </div>
+<script>
+document.addEventListener('click', function(event) {
+  if (!window.matchMedia('(max-width: 768px)').matches) return;
+
+  const bio = event.target.closest('.author-bio');
+  const summary = event.target.closest('.author-card summary');
+
+  if (bio) return;
+
+  document.querySelectorAll('.author-card[open]').forEach(function(card) {
+    if (summary && card === summary.closest('.author-card')) return;
+    card.removeAttribute('open');
+  });
+});
+</script>
