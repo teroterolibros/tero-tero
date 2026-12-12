@@ -579,3 +579,17 @@ a:focus img {
     font-size: 0.88rem;
   }
 }
+/* CORRECCIÓN DE TEXTO SOLO EN CELULARES */
+
+@media (max-width: 768px) {
+  .author-card[open] .author-bio,
+  .author-card[open] .author-bio p,
+  .author-card[open] .author-bio-content,
+  .author-card[open] .author-bio-content p {
+    color: #333333 !important;
+  }
+
+  .author-card[open] .author-bio-content h3 {
+    color: #78C7E8 !important;
+  }
+}
